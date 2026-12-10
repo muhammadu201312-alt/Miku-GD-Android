@@ -1,0 +1,11 @@
+{
+  "geode": "v6.1.0",
+  "gd": {
+    "android": "2.2091"
+  },
+  "id": "muhammadu.miku-gd-android",
+  "name": "Miku GD Android",
+  "version": "v0.1.0",
+  "developer": "muhammadu201312-alt",
+  "description": "Early Android Geode project scaffold for a Hatsune Miku Geometry Dash mod."
+}
